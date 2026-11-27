@@ -9,4 +9,4 @@ Personal portfolio showcasing 17 selected video edits, showroom films, festive c
 - **Zero Dependencies:** Single-file static build (`index.html`) using Fraunces and Outfit typography, ready for instant deployment on GitHub Pages.
 
 ## Live Site
-Hosted via GitHub Pages at `https://<koitarshit19>.github.io`
+Hosted via GitHub Pages at `https://koitarshit19.github.io/Portfolio/`
